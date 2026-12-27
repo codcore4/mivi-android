@@ -8,8 +8,10 @@ Open the APK on Android 8 or later and confirm the installation. For updates, in
 
 ## Privacy and sources
 
-Progress and saved words stay on the device. Mivi checks the latest public release on Firebase Hosting and, with your permission, subscribes to release notifications using Firebase Cloud Messaging. Your chosen speech engine handles German pronunciation. A downloaded German voice lets you practise offline.
+Study progress and saved words stay on this device. Uninstalling clears them. Signing in is optional and shares your verified email, app version and login record with the Mivi operator through Firebase. You can separately opt in to sharing practice totals. Use **Study settings → Account & privacy** to manage sharing or delete your online account. Signing in does not back up your progress.
 
-The adapted vocabulary deck bundled in the APK is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It uses Wiktionary contributions via Kaikki, IPA dictionaries, and the [Dorothea word list](https://github.com/wi-wissen/dorothea-data). The study levels are approximate. See **Study settings → About Mivi & sources** for attribution and licenses.
+Mivi checks the latest public release on Firebase Hosting and, with your permission, subscribes to release notifications using Firebase Cloud Messaging. Your chosen speech engine handles German pronunciation. A downloaded German voice lets you practise offline.
+
+The adapted vocabulary deck bundled in the APK is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It uses Wiktionary contributions via Kaikki, IPA dictionaries, and the [Dorothea word list](https://github.com/wi-wissen/dorothea-data). The study levels are approximate. See [privacy, attribution and licenses](https://mivi-german-5f71e9.web.app/licenses.txt).
 
 This repository contains public releases and their notes.

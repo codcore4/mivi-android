@@ -10,7 +10,7 @@ From 1.3 onward, turn on **Study settings → App updates → Update notificatio
 
 ## Privacy and sources
 
-Study progress and saved words stay on this device. Uninstalling clears them. Signing in is optional and shares your verified email, app version and login record with the Mivi operator through Firebase. You can separately opt in to sharing practice totals. Use **Study settings → Account & privacy** to manage sharing or delete your online account. Signing in does not back up your progress.
+Sign in with a verified email to keep study progress on this phone and enable optional release alerts. Guest practice ends with the session. Your practice history, scores and saved words stay on this phone. Removing Mivi clears them. The first verified account on this phone retains earlier local progress. Signing in shares your email, app version and login record with the Mivi operator using Firebase. Version 1.4 sends no practice activity. Earlier totals you chose to share may remain in your record. See Study settings → Data policy. Delete the account, online record and this account’s local progress under My account.
 
 Mivi checks the latest public release on Firebase Hosting and, with your permission, subscribes to release notifications using Firebase Cloud Messaging. Your chosen speech engine handles German pronunciation. A downloaded German voice lets you practise offline.
 

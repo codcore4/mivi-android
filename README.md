@@ -4,7 +4,9 @@ Learn German with swipeable flashcards and short grammar exercises. Mivi include
 
 **[Download the latest signed Mivi APK](https://github.com/codcore4/mivi-android/releases/latest/download/Mivi.apk)** · [Release history](https://github.com/codcore4/mivi-android/releases)
 
-Open the APK on Android 8 or later and confirm the installation. For updates, install over your existing copy to keep your study history. Open **Study settings → App updates** to check manually or turn on optional release notifications.
+Open the APK on Android 8 or later and confirm the installation. If you have Mivi 1.1 or 1.2, choose **Update** to keep your progress. Keep your existing copy installed.
+
+From 1.3 onward, turn on **Study settings → App updates → Update notifications** to receive release alerts. Tap the alert or use **Check for updates**, then choose **Update now**. Allow Mivi as an installation source if Android asks, return to Mivi and confirm **Update**. Mivi verifies each update and sends it directly to the Android installer.
 
 ## Privacy and sources
 
